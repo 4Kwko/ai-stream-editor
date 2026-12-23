@@ -4,7 +4,14 @@
 
 **Português** · [English](docs/README.en.md)
 
-Automação local que acompanha um canal da Twitch, baixa os VODs públicos novos e gera cortes com legenda em português. O resultado aparece numa galeria, onde cada corte é assistido e marcado como **Gostei** ou **Não gostei**.
+Acompanha um canal da Twitch, baixa as lives gravadas e sugere cortes com legenda em português. Os cortes aparecem numa galeria, onde cada um é assistido e marcado como **Gostei** ou **Não gostei**.
+
+<img src="docs/assets/gallery-demo.png" width="100%" alt="Galeria do AI Stream Editor em modo demonstração: estado do canal no topo e três cortes para avaliar, com os botões Gostei e Não gostei." />
+<p align="center"><sub>Modo demonstração, com dados simulados. Para abrir assim: <code>npm run dev:mock</code>.</sub></p>
+
+## Por que fiz
+
+A ideia veio das lives que faço na Twitch. Em vez de rever a gravação inteira para achar o que vira corte, quero abrir a galeria e só escolher.
 
 Tudo roda no computador do usuário: download, transcrição, seleção e renderização. Não há serviço pago, conta de nuvem nem envio de áudio para terceiros.
 

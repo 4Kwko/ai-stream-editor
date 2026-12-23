@@ -4,7 +4,14 @@
 
 [Português](../README.md) · **English**
 
-Local automation that watches a Twitch channel, downloads new public VODs and turns them into clips with Portuguese captions. The clips show up in a gallery where each one is watched and rated **Like** or **Dislike**.
+Watches a Twitch channel, downloads past streams and suggests clips with Portuguese captions. The clips show up in a gallery where each one is watched and rated **Like** or **Dislike**.
+
+<img src="assets/gallery-demo.png" width="100%" alt="AI Stream Editor gallery in demo mode, in Portuguese: channel status at the top and three clips to rate, each with Like and Dislike buttons." />
+<p align="center"><sub>Demo mode, with simulated data. To open it like this: <code>npm run dev:mock</code>.</sub></p>
+
+## Why I built it
+
+The idea came from my own Twitch streams. Instead of rewatching a whole recording to find what could become a clip, I want to open the gallery and just choose.
 
 Everything runs on the user's computer: download, transcription, selection and rendering. No paid service, cloud account or third-party audio upload is involved.
 
