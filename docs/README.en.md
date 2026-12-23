@@ -1,3 +1,5 @@
+<img src="assets/cover.svg" width="100%" alt="AI Stream Editor. Python, Whisper, FFmpeg." />
+
 # AI Stream Editor
 
 [Português](../README.md) · **English**
