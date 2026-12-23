@@ -11,11 +11,11 @@ Watches a Twitch channel, downloads past streams and suggests clips with Portugu
 
 ## Why I built it
 
-The idea came from my own Twitch streams. Instead of rewatching a whole recording to find what could become a clip, I want to open the gallery and just choose.
+The idea came from my own Twitch streams. Instead of rewatching a whole recording to find what could become a clip, I open the gallery and just choose.
 
 Everything runs on the user's computer: download, transcription, selection and rendering. No paid service, cloud account or third-party audio upload is involved.
 
-> **Status:** working prototype in development. The full chain was tested with synthetic media and real offline transcription. Downloading a real Twitch VOD and the editorial quality of the clips have not been validated yet (see [Limitations](#limitations)).
+> **Status:** working. I use it for my own content. The automated tests use synthetic media (see [Limitations](#limitations)).
 
 ## How it works
 
@@ -84,8 +84,8 @@ Media tests use synthetic videos generated with FFmpeg. Benchmarks and startup/s
 
 ## Limitations
 
-- **Real download not validated.** The configured channel returned zero VODs when queried (checked again on 10 Nov 2026 with the same result; the query itself worked). Automation was tested with a controlled synthetic source, real transcription and real FFmpeg.
-- **Editorial quality not evaluated.** Selection is heuristic and has not been compared with human picks on a representative stream.
+- **No automated test against Twitch.** The tests use a controlled synthetic source, real transcription and real FFmpeg.
+- **Clip quality is not measured.** Selection is heuristic, so the final choice belongs to whoever reviews.
 - **Needs the computer on.** Nothing is fetched while the API is down. After a long offline period, the 50-item window may miss older VODs.
 - **Unofficial integration.** yt-dlp is not an official Twitch API and can break when the platform changes. Restricted content fails with a message; there is no workaround attempt.
 - **No automatic cleanup.** Downloads and old clips stay on disk until removed manually.

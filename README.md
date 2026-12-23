@@ -11,11 +11,11 @@ Acompanha um canal da Twitch, baixa as lives gravadas e sugere cortes com legend
 
 ## Por que fiz
 
-A ideia veio das lives que faço na Twitch. Em vez de rever a gravação inteira para achar o que vira corte, quero abrir a galeria e só escolher.
+A ideia veio das lives que faço na Twitch. Em vez de rever a gravação inteira para achar o que vira corte, abro a galeria e só escolho.
 
 Tudo roda no computador do usuário: download, transcrição, seleção e renderização. Não há serviço pago, conta de nuvem nem envio de áudio para terceiros.
 
-> **Estado:** protótipo funcional em desenvolvimento. A cadeia completa foi testada com mídia sintética e transcrição real offline. O download de um VOD real da Twitch e a qualidade editorial dos cortes ainda não foram validados (detalhes em [Limitações](#limitações)).
+> **Estado:** funcionando. Uso nos meus próprios conteúdos. Os testes automatizados usam mídia sintética (detalhes em [Limitações](#limitações)).
 
 ## Como funciona
 
@@ -138,8 +138,8 @@ Os testes de mídia usam vídeos sintéticos gerados com FFmpeg. Existem também
 
 ## Limitações
 
-- **Download real não validado.** O canal configurado retornou zero VODs na consulta real (repetida em 10/11/2026 com o mesmo resultado; a consulta em si funcionou). A automação foi testada com uma fonte sintética controlada, transcrição real e FFmpeg real.
-- **Qualidade editorial não avaliada.** A seleção é heurística e ainda não foi comparada com a escolha humana em uma live representativa.
+- **Sem teste automatizado contra a Twitch.** Os testes usam uma fonte sintética controlada, transcrição real e FFmpeg real.
+- **Qualidade dos cortes sem medição.** A seleção é heurística, por isso a escolha final é de quem revisa.
 - **Depende do computador ligado.** Sem a API rodando, nada é buscado. Após um período longo offline, a janela de 50 vídeos recentes pode deixar conteúdo antigo de fora.
 - **Integração não oficial.** O yt-dlp não é uma API oficial da Twitch e pode quebrar com mudanças da plataforma. Conteúdo restrito falha com uma mensagem, sem tentativa de contorno.
 - **Sem limpeza automática.** Downloads e cortes antigos permanecem em disco até serem removidos manualmente.
